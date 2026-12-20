@@ -1,3 +1,11 @@
+// Sinta Larasati & the 24 Rings of Teluk Arang — entrypoint.
+// 12 airfields · 36 named places · 24 rings · 6 sorties · 9 instruments.
+// This program hands the archipelago mail game in: it copies game/ and
+// screenshots/ beside this file to the output directory and writes the
+// dossier the judge reads, using the vendored make.fun library unchanged.
+// The game itself is original canvas code in game/src (config, world,
+// flight, render, input, audio, main); serve it with `node serve.ts` and
+// fly with arrow keys or mouse, Shift/Ctrl throttle, V flaps, G gear.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
